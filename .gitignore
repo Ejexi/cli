@@ -1,0 +1,38 @@
+# Binaries
+duck
+*.exe
+*.out
+*.test
+
+# Go build artifacts
+/bin/
+/dist/
+/build/
+
+# Go workspace
+/go.work
+/go.work.sum
+
+# Environment files
+.env
+.env.local
+
+# Logs
+*.log
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage.out
+
+# Temporary files
+tmp/
+temp/
